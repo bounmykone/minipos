@@ -1,0 +1,44 @@
+All Table
+
+1. Table store (Model)
+    Fill            Fill Type
+    - name          str
+    - image         str
+    - qty           int
+    - price_buy     int
+    - price_sell    int
+
+2. Table: User (Model)
+    Fill            Fill Type
+    - name          str
+    - email         str
+    - password      str
+
+3. Table: Transection (Model)
+    Fill            Fill Type
+    - tran_id       str
+    - tran_type     str
+    - product_id    int
+    - qty           int
+    - price         int
+    - detail        str
+4. Table: Bill (Model)
+    Fill            Fill Type
+    - bill_id       str
+    - customer_name str
+    - customer_tel  str
+
+5. Table: Bill_list (Model)
+    Fill            Fill Type
+    - bill_id       str
+    - name          str
+    - qty           int
+    - price         int
+
+Controntroller:
+
+    - StoreController
+    - UserController
+    - TransectionController
+    - BillController
+    - ReportController
